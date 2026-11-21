@@ -1,7 +1,7 @@
 # A Tool for End-to-End Analytics: From Multi-driven Analytical Modeling to Goal-oriented Data Storytelling
 The repository includes the functional prototype developed under a research grant, which focuses on implementing an analytical modeling methodology utilizing Large Language Models (LLMs). The system achieves automation of Data Warehouse creation and the production of storytelling dashboards by combining database schemas (using a data-driven approach) with the strategic business requirements defined in i* (using a requirements-driven approach).
 
-## Demonstration Video:** [Click here to watch the tool in action](https://youtu.be/oj_Ua2Bve58)
+## Demonstration Video:** [Click here to watch the tool in action](https://www.youtube.com/watch?v=Oqb628FNyFc) 
 
 ## 1. System Architecture
 The platform runs entirely in Docker and consists of three main synchronously communicating services:
